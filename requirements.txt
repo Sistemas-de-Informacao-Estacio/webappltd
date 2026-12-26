@@ -1,0 +1,14 @@
+streamlit
+streamlit-chat
+python-dotenv
+langchain
+openai
+openpyxl
+pandas
+plotly
+joblib
+reportlab
+joblib
+google-generativeai
+qrcode
+langchain-community
